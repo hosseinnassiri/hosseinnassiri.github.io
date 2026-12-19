@@ -4,6 +4,13 @@ email: hossein.nassiri@gmail.com
 github_username: hosseinnassiri
 linkedin_url: https://www.linkedin.com/in/hosseinnassiri
 
+exclude:
+  - docker-compose.yml
+  - readme.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
 show_downloads: false
 # Your Google Analytics tracking ID
 google_analytics:

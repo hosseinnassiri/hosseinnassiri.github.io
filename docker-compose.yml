@@ -1,13 +1,16 @@
+# Local preview: docker compose up, then open http://localhost:4000
 services:
   jekyll:
     container_name: online-cv
-    image: jekyll/builder:4.0
-    command: jekyll serve --watch --force_polling --verbose --livereload --host 0.0.0.0
+    image: ruby:3.4
+    working_dir: /srv/jekyll
+    command: sh -c "bundle install && bundle exec jekyll serve --host 0.0.0.0 --livereload --force_polling"
     volumes:
-      - .:/srv/jekyll:Z
-    environment:
-      JEKYLL_UID: 1001
-      JEKYLL_GID: 1001
-      JEKYLL_VERSION: 3.8
+      - .:/srv/jekyll
+      - bundle:/usr/local/bundle
     ports:
       - 4000:4000
+      - 35729:35729
+
+volumes:
+  bundle:
