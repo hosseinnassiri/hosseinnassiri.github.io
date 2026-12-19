@@ -1,6 +1,6 @@
 ---
 title: Secure Azure Service Bus
-order: 9
+order: 4
 description: 'An event-driven Azure Functions app behind Azure API Management, secured end to end with managed identities and Entra ID, deployed with Bicep and GitHub Actions'
 image:
 tags: [azure, service-bus, azure-functions, api-management, managed-identity, bicep, github-actions]

@@ -1,6 +1,6 @@
 ---
 title: Azure Container Apps with Bicep
-order: 4
+order: 5
 description: 'Deploying containerized apps to Azure Container Apps with Bicep and GitHub Actions, authenticated with OIDC workload identity federation'
 image:
 tags: [azure, container-apps, bicep, github-actions, oidc, iac]
