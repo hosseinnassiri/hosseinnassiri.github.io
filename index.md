@@ -66,6 +66,7 @@ English (fluent), French (intermediate)
 
 ## Projects
 
-{% for project in site.projects %}
-* [{{ project.title }}]({{ project.url }})
+{% assign projects = site.projects | sort: "order" %}
+{% for project in projects %}
+* [{{ project.title }}]({{ project.url }}): {{ project.description }}
 {% endfor %}

@@ -1,5 +1,6 @@
 ---
 title: Publish / Subscribe with Docker
+order: 10
 description: 'A publish / subscribe messaging template in .NET with MassTransit, RabbitMQ and MongoDB, run locally with Docker Compose'
 image:
 tags: [.net, docker, docker-compose, rabbitmq, masstransit, mongodb]

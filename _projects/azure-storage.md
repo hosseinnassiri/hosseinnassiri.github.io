@@ -1,5 +1,6 @@
 ---
 title: Using Azure Storage Account
+order: 11
 description: 'An ASP.NET Core API that uploads, downloads and lists files in Azure Blob Storage, authenticated with an Entra ID app registration'
 image:
 tags: [.net, azure, azure-storage, blob, entra-id]

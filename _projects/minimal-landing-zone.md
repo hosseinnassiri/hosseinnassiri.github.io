@@ -1,5 +1,6 @@
 ---
 title: Minimal Azure Landing Zone
+order: 12
 description: 'A minimal hub landing zone in Bicep, based on the Cloud Adoption Framework, with logging, hub networking, Azure Firewall, private DNS and Entra ID point-to-site VPN'
 image:
 tags: [azure, landing-zone, bicep, iac, networking, github-actions]
