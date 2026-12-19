@@ -1,8 +1,20 @@
 title: Hossein Nassiri
+lang: en-US
+url: https://hosseinnassiri.github.io
 description: Principal Cloud Solution Architect
 email: hossein.nassiri@gmail.com
 github_username: hosseinnassiri
 linkedin_url: https://www.linkedin.com/in/hosseinnassiri
+
+# Used by jekyll-seo-tag to describe the site owner to search engines
+author:
+  name: Hossein Nassiri
+  url: https://hosseinnassiri.github.io
+social:
+  name: Hossein Nassiri
+  links:
+    - https://www.linkedin.com/in/hosseinnassiri
+    - https://github.com/hosseinnassiri
 
 exclude:
   - docker-compose.yml
@@ -15,7 +27,8 @@ show_downloads: false
 # Your Google Analytics tracking ID
 google_analytics:
 github:
-  is_project_page: true
+  is_project_page: false
+  is_user_page: true
 
 remote_theme: pages-themes/architect@v0.2.0
 plugins:

@@ -1,3 +1,8 @@
+---
+title: ""
+description: Principal Cloud Solution Architect in Montreal with 20+ years designing secure, governed Azure platforms, landing zones, DevSecOps and agentic AI for cloud operations.
+---
+
 # Principal Cloud Solution Architect | Azure Solutions Architect Expert
 
 Principal Cloud Solution Architect with **20+ years** of experience designing and governing enterprise cloud platforms in regulated environments. Proven track record of establishing Azure landing zones, security baselines, and policy-driven governance aligned with NIST, CIS, PCI, SOC 2, and ISO 27001. Trusted advisor to engineering and security leadership, delivering scalable, secure, and cost-optimized cloud architectures with measurable business impact. Currently leading agentic AI initiatives that automate cloud operations end to end, with human-in-the-loop and policy-as-code guardrails.

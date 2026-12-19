@@ -4,6 +4,6 @@ layout: default
 
 <h1>{{ page.name }}</h1>
 <h3>{{ page.date | date: '%h, %Y' }}</h3>
-<a target="_blank" href="{{page.cert_url}}">Verify my {{ page.short_name }} certificate here!</a>
+<p><a target="_blank" rel="noopener" href="{{ page.cert_url }}">Verify {{ page.short_name }} on Microsoft Learn</a></p>
 
-<p>{{ content }}</p>
+{{ content }}
