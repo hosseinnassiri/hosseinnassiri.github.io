@@ -5,6 +5,8 @@ description: 'An event-driven Azure Functions app behind Azure API Management, s
 image:
 tags: [azure, service-bus, azure-functions, api-management, managed-identity, bicep, github-actions]
 repository_url: https://github.com/hosseinnassiri/azuresamples-servicebus-functionapp
+short_title: Secure Service Bus
+summary: Functions behind API Management, secured with managed identities.
 ---
 
 ## Overview

@@ -5,6 +5,8 @@ description: 'Deploying containerized apps to Azure Container Apps with Bicep an
 image:
 tags: [azure, container-apps, bicep, github-actions, oidc, iac]
 repository_url: https://github.com/hosseinnassiri/azuresamples-containerapps
+short_title: Container Apps
+summary: Deployed by GitHub Actions with OIDC, no stored secrets.
 ---
 
 ## Overview

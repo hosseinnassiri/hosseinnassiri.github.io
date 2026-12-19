@@ -2,6 +2,7 @@ title: Hossein Nassiri
 lang: en-US
 url: https://hosseinnassiri.github.io
 description: Principal Cloud Solution Architect
+location: Montreal, Canada
 email: hossein.nassiri@gmail.com
 github_username: hosseinnassiri
 linkedin_url: https://www.linkedin.com/in/hosseinnassiri
@@ -23,17 +24,7 @@ exclude:
   - Gemfile.lock
   - vendor
 
-show_downloads: false
-# Your Google Analytics tracking ID
-google_analytics:
-github:
-  is_project_page: false
-  is_user_page: true
-
-remote_theme: pages-themes/architect@v0.2.0
 plugins:
-  - jekyll-remote-theme # add this line to the plugins list if you already have one
-  - jekyll-feed
   - jekyll-sitemap
   - jekyll-seo-tag
 
@@ -41,12 +32,6 @@ collections:
   certificates:
     output: true
   projects:
-    output: true
-  collection_nav_links:
-    output: true
-  collection_projects:
-    output: true
-  collection_social:
     output: true
 
 defaults:
@@ -60,38 +45,3 @@ defaults:
       type: "projects"
     values:
       layout: "project"
-
-# projects:
-#   - title: "Project 1"
-#     description: "A collection of my projects and their details."
-#     url: "/projects/"
-#     image: "/assets/images/projects.jpg"
-#   - title: "Project 2"
-#     description: "A collection of my blog posts and articles."
-#     url: "/blog/"
-#     image: "/assets/images/blog.jpg"
-
-highlights:
-  - Reduced infrastructure costs by up to 45% by modernizing legacy platforms to Azure-native architectures, while doubling deployment velocity
-  - Architected an agentic AI proof of concept that automates Azure landing zone vending and multi-environment change delivery, with human-in-the-loop and policy-as-code guardrails
-  - Delivered enterprise DevSecOps transformation, reducing vulnerability detection cycle from 45 days to 7 days
-  - Led SOC 2 Type II certification, enabling SaaS expansion into healthcare and fintech markets
-  - Built and led cross-functional teams of 15+ engineers and architects
-
-skills:
-  - area: Cloud architecture
-    details: Enterprise Azure architecture, landing zones, Azure Well-Architected Framework, AWS migration
-  - area: Security, governance & identity
-    details: Azure Policy, Management Groups, security baselines, Microsoft Defender for Cloud, Zero Trust IAM, Entra ID, Conditional Access, MFA, PIM
-  - area: Infrastructure as Code & automation
-    details: Terraform, Bicep, ARM, policy-as-code, PowerShell
-  - area: Platform & DevSecOps
-    details: AKS / Kubernetes, secure CI/CD (Azure DevOps, GitHub Actions, SAST/DAST)
-  - area: Data platforms
-    details: Microsoft Fabric, Azure Data Lake, Data Factory
-  - area: AI & agentic systems
-    details: Multi-agent design, LangChain / LangGraph, Model Context Protocol (MCP), Microsoft Foundry, Claude, human-in-the-loop, knowledge graphs (Neo4j), LLM tracing and evals
-  - area: Architecture patterns
-    details: Multi-tenant SaaS, microservices, CQRS, Event Sourcing, MongoDB
-
-content:

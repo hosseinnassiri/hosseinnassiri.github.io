@@ -5,6 +5,7 @@ description: 'Read-only Azure operations skills for Claude Code and GitHub Copil
 image:
 tags: [ai-agents, claude-code, github-copilot, azure, finops, rbac, powershell]
 repository_url: https://github.com/hosseinnassiri/azure-ops-skills
+summary: Read-only RBAC auditor, waste hunter and RoastBot for Claude Code and Copilot.
 ---
 
 ## Overview

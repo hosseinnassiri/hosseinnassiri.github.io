@@ -1,0 +1,9 @@
+# Headline numbers in the hero strip. "figure" may contain a span with class "accent".
+- figure: '45<span class="accent">%</span>'
+  label: lower infrastructure costs after modernizing to Azure-native
+- figure: '45<span class="accent accent--italic"> to </span>7'
+  label: days to detect vulnerabilities, through DevSecOps
+- figure: '<span class="accent">$</span>20M'
+  label: saved by an AWS data-centre migration
+- figure: '15<span class="accent">+</span>'
+  label: engineers and architects led

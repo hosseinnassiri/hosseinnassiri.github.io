@@ -5,6 +5,13 @@ description: 'An AI agent that provisions, operates and maintains Azure workload
 image:
 tags: [ai-agents, langchain, azure, bicep, opa, github-actions, python]
 repository_url: https://github.com/hosseinnassiri/azure-ops-agent
+featured: true
+tech: [LangChain, Bicep, OPA, Neo4j]
+flow:
+  - Request, in plain language
+  - Orchestrator agent + specialist subagents
+  - [OPA policy check, Pull request + review]
+  - Deployed to Azure by GitHub Actions
 ---
 
 ## Overview

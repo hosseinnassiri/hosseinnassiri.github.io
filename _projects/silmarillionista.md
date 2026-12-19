@@ -5,6 +5,8 @@ description: 'A question-answering agent that combines vector search and a Neo4j
 image:
 tags: [ai-agents, rag, langgraph, neo4j, knowledge-graph, llm-evals, python]
 repository_url: https://github.com/hosseinnassiri/silmarillionista
+short_title: Silmarillion Agent
+summary: RAG plus a Neo4j knowledge graph, with evals and a regression gate.
 ---
 
 ## Overview

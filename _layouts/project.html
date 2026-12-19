@@ -1,15 +1,20 @@
 ---
-layout: default
+layout: page
 ---
-
-<h1>{{ page.title }}</h1>
-
-<p>{{ page.description }}</p>
-<p><a target="_blank" rel="noopener" href="{{ page.repository_url }}">View the code on GitHub</a></p>
-<small>
-    {% for tag in page.tags %}
-    {{ tag | upcase }}
-    {% endfor %}
-</small>
-
-{{ content }}
+<article class="article">
+  <a class="back-link" href="{{ '/#work' | relative_url }}">← All projects</a>
+  <p class="eyebrow">Project</p>
+  <h1 class="display article__title">{{ page.title }}</h1>
+  <p class="article__lede">{{ page.description }}</p>
+  {% if page.tags %}
+  <ul class="chips chips--light" aria-label="Topics">
+    {% for tag in page.tags %}<li class="chip">{{ tag }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  <div class="actions">
+    <a class="btn btn--dark" href="{{ page.repository_url }}" target="_blank" rel="noopener">View the code on GitHub</a>
+  </div>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

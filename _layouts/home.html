@@ -1,0 +1,116 @@
+---
+layout: default
+---
+<div class="hero grid-bg">
+  <div class="container">
+    {% include nav.html %}
+    <header class="hero__intro rise">
+      <p class="eyebrow eyebrow--rule">{{ site.description }} · {{ site.location | split: "," | first }}</p>
+      <h1 class="display hero__title">{{ page.headline }} <em class="accent">{{ page.headline_accent }}</em></h1>
+      <p class="hero__lede">{{ page.lede }}</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="{{ site.linkedin_url }}" rel="noopener">Connect on LinkedIn</a>
+        <a class="btn btn--ghost" href="https://github.com/{{ site.github_username }}" rel="noopener">View GitHub</a>
+      </div>
+    </header>
+    <ul class="stats">
+      {% for stat in site.data.stats %}
+      <li class="stat">
+        <span class="stat__figure">{{ stat.figure }}</span>
+        <span class="stat__label">{{ stat.label }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+
+<main id="main" class="container sections">
+
+  <section id="work" class="section">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow">01 · Selected work</p>
+        <h2 class="display section__title">Projects that put the ideas <em>into code.</em></h2>
+      </div>
+      <a class="section__more" href="https://github.com/{{ site.github_username }}?tab=repositories" rel="noopener">All repositories on GitHub</a>
+    </div>
+
+    {% assign projects = site.projects | sort: "order" %}
+    {% assign featured = projects | where: "featured", true | first %}
+    {% if featured %}
+    <a class="feature" href="{{ featured.url | relative_url }}">
+      <div class="feature__text">
+        <span class="eyebrow eyebrow--light">Featured</span>
+        <span class="display feature__title">{{ featured.title }}</span>
+        <span class="feature__desc">{{ featured.description }}</span>
+        {% if featured.tech %}
+        <span class="chips">{% for t in featured.tech %}<span class="chip">{{ t }}</span>{% endfor %}</span>
+        {% endif %}
+      </div>
+      {% if featured.flow %}
+      <div class="flow" aria-label="How it works">
+        {% for step in featured.flow %}
+          {% if step.first %}
+          <div class="flow__row">{% for s in step %}<span class="flow__step">{{ s }}</span>{% endfor %}</div>
+          {% else %}
+          <div class="flow__step{% if forloop.index == 2 %} flow__step--key{% endif %}">{{ step }}</div>
+          {% endif %}
+          {% unless forloop.last %}<div class="flow__arrow" aria-hidden="true">↓</div>{% endunless %}
+        {% endfor %}
+      </div>
+      {% endif %}
+    </a>
+    {% endif %}
+
+    <div class="tiles">
+      {% assign n = 1 %}
+      {% for project in projects %}
+      {% unless project.featured %}
+      {% assign n = n | plus: 1 %}
+      <a class="tile" href="{{ project.url | relative_url }}">
+        <span class="tile__num">{% if n < 10 %}0{% endif %}{{ n }}</span>
+        <span class="display tile__title">{{ project.short_title | default: project.title }}</span>
+        <span class="tile__desc">{{ project.summary | default: project.description }}</span>
+      </a>
+      {% endunless %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="experience" class="section section--split">
+    <div class="section__aside">
+      <p class="eyebrow">02 · Experience</p>
+      <h2 class="display section__title">A decade of <em>cloud at scale.</em></h2>
+    </div>
+    <ol class="timeline">
+      {% for job in site.data.experience %}
+      <li class="timeline__item">
+        <span class="timeline__period">{{ job.period }}</span>
+        <div>
+          <h3 class="display timeline__title">{{ job.title }}</h3>
+          <p class="timeline__company">{{ job.company }}</p>
+          {% if job.summary %}<p class="timeline__summary">{{ job.summary }}</p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section id="credentials" class="section section--split">
+    <div class="section__aside">
+      <p class="eyebrow">03 · Credentials</p>
+      <h2 class="display section__title">Certified by <em>Microsoft.</em></h2>
+    </div>
+    <div class="certs">
+      {% assign certificates = site.certificates | sort: "order" %}
+      {% for cert in certificates %}
+      <a class="cert" href="{{ cert.url | relative_url }}">
+        <span class="cert__seal display" aria-hidden="true">{{ cert.badge }}</span>
+        <span class="cert__name">{{ cert.title_short }}</span>
+        <span class="cert__code">{{ cert.short_name }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+</main>
